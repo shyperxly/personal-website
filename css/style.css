@@ -1,0 +1,126 @@
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  transition:
+    background-color 250ms ease,
+    color 250ms ease;
+}
+
+.dark body {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+.dark header {
+  background-color: #0f172a !important;
+  color: #e2e8f0;
+}
+
+.dark main > section,
+.dark footer {
+  background-color: #0f172a !important;
+  color: #e2e8f0;
+}
+
+.dark main > section:nth-of-type(odd) {
+  background-color: #111c2f !important;
+}
+
+.dark nav a:not(.text-indigo-600),
+.dark footer a:not(.text-indigo-600) {
+  color: #cbd5e1;
+}
+
+.dark h1,
+.dark h2:not(.text-indigo-600),
+.dark h3:not(.text-indigo-600) {
+  color: #f8fafc;
+}
+
+.dark .text-slate-900,
+.dark .text-slate-700,
+.dark .text-slate-600,
+.dark .text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-900 {
+  color: #f8fafc !important;
+}
+
+.dark article,
+.dark #skills .grid > div,
+.dark #contact form,
+.dark #contact .border-slate-200.bg-slate-50 {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0;
+}
+
+.dark .border-slate-200 {
+  border-color: #334155 !important;
+}
+
+.dark .bg-slate-100 {
+  background-color: #273449 !important;
+}
+
+.dark input,
+.dark textarea {
+  background-color: #0f172a !important;
+  border-color: #475569 !important;
+  color: #f8fafc !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8;
+}
+
+.dark input:focus,
+.dark textarea:focus {
+  border-color: #818cf8 !important;
+}
+
+.dark #theme-toggle {
+  color: #fef08a;
+}
+
+/* SCROLL ANIMATION */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Menghormati preferensi reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

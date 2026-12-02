@@ -1,927 +1,704 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dude Darmawan | Portofolio</title>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
-    />
-    <link rel="stylesheet" href="css/tailwind.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
 
-  <body>
-    <header class="bg-white shadow-sm">
-      <nav
-        class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-5 sm:flex-row"
-      >
-        <!-- Logo -->
-        <a href="#home" class="text-2xl font-bold text-indigo-600"> Dude. </a>
-        <!-- Navigation -->
-        <ul
-          class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-700"
-        >
-          <li>
-            <a href="#home" class="transition-colors hover:text-indigo-600">
-              Home
-            </a>
-          </li>
-          <li>
-            <a href="#about" class="transition-colors hover:text-indigo-600">
-              About
-            </a>
-          </li>
-          <li>
-            <a href="#skills" class="transition-colors hover:text-indigo-600">
-              Skills
-            </a>
-          </li>
-          <li>
-            <a href="#projects" class="transition-colors hover:text-indigo-600">
-              Projects
-            </a>
-          </li>
-          <li>
-            <a href="#contact" class="transition-colors hover:text-indigo-600">
-              Contact
-            </a>
-          </li>
-        </ul>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dude Darmawan | Portofolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+  <link rel="stylesheet" href="css/tailwind.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
 
-        <!-- Dark Mode Toggle -->
-        <button
-          id="theme-toggle"
-          type="button"
-          aria-label="Aktifkan mode gelap"
-          aria-pressed="false"
-          class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-xl transition duration-300 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700"
-        >
-          <span id="theme-icon">🌙</span>
-        </button>
-      </nav>
-    </header>
+<body>
+  <header class="bg-white shadow-sm">
+    <nav class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-5 sm:flex-row">
+      <a href="#home" class="text-2xl font-bold text-indigo-600"> Dude. </a>
+      <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+        <li>
+          <a href="#home" class="transition-colors hover:text-indigo-600">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="transition-colors hover:text-indigo-600">
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="transition-colors hover:text-indigo-600">
+            Skills
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="transition-colors hover:text-indigo-600">
+            Projects
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="transition-colors hover:text-indigo-600">
+            Contact
+          </a>
+        </li>
+      </ul>
 
-    <main>
-      <section
-        id="home"
-        class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div
-          class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2"
-        >
-          <!-- Hero Content -->
-          <div class="text-center md:text-left" data-reveal>
-            <p class="mb-3 font-semibold text-indigo-600">Hi, I'm</p>
+      <!-- Dark Mode Toggle -->
+      <button id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false"
+        class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-xl transition duration-300 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700">
+        <span id="theme-icon">🌙</span>
+      </button>
+    </nav>
+  </header>
 
-            <h1 class="mb-4 text-4xl font-bold text-slate-900 md:text-5xl">
-              Dude Darmawan
-            </h1>
+  <main>
+    <section id="home"
+      class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2">
+        <!-- Hero Content -->
+        <div class="text-center md:text-left" data-reveal>
+          <p class="mb-3 font-semibold text-indigo-600">Hi, I'm</p>
 
-            <h2 class="mb-5 text-2xl font-semibold text-indigo-600">
-              Full Stack Developer
-            </h2>
+          <h1 class="mb-4 text-4xl font-bold text-slate-900 md:text-5xl">
+            Dude Darmawan
+          </h1>
 
-            <p class="mb-8 leading-relaxed text-slate-600">
-              Saya sedang belajar membangun website modern yang responsif,
-              interaktif, dan bermanfaat.
-            </p>
+          <h2 class="mb-5 text-2xl font-semibold text-indigo-600">
+            Full Stack Developer
+          </h2>
 
-            <a
-              href="#projects"
-              class="inline-block rounded-lg bg-indigo-600 px-6 py-3 font-semibold text-white transition hover:-translate-y-1 hover:bg-indigo-700"
-            >
-              View My Projects →
-            </a>
+          <p class="mb-8 leading-relaxed text-slate-600">
+            Saya sedang belajar membangun website modern yang responsif,
+            interaktif, dan bermanfaat.
+          </p>
+
+          <a href="#projects"
+            class="inline-block rounded-lg bg-indigo-600 px-6 py-3 font-semibold text-white transition hover:-translate-y-1 hover:bg-indigo-700">
+            View My Projects →
+          </a>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="flex justify-center" data-reveal style="--reveal-delay: 120ms">
+          <img src="assets/images/dude.jpg" alt="Foto profil Dude Darmawan"
+            class="w-full max-w-sm rounded-2xl object-cover shadow-xl" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about"
+      class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2">
+        <div class="flex justify-center" data-reveal style="--reveal-delay: 120ms">
+          <img src="assets/images/dudee.jpeg" alt="Foto profil Dude Darmawan"
+            class="w-full max-w-sm rounded-2xl object-cover shadow-xl" />
+        </div>
+        <div class="mx-auto max-w-3xl px-6 text-center md:text-left" data-reveal>
+          <h2 class="mb-8 text-3xl font-bold text-indigo-600">About Me</h2>
+
+          <p class="mb-5 leading-relaxed text-slate-600">
+            Halo, saya Dude Darmawan. Saya seorang developer pemula yang
+            sedang mempelajari pengembangan website.
+          </p>
+
+          <p class="leading-relaxed text-slate-600">
+            Saya memiliki ketertarikan pada fullstack development dan ingin
+            terus mengembangkan kemampuan saya dalam membangun website modern,
+            responsif, dan interaktif.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills"
+      class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto max-w-6xl px-6">
+        <!-- Section Heading -->
+        <div class="mb-12 text-center" data-reveal>
+          <h2 class="text-3xl font-bold text-indigo-600 ">My Tech Stack</h2>
+
+          <p class="mt-3 text-slate-500">
+            Technologies and tools I work with
+          </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6">
+          <!-- HTML -->
+          <div
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-html5-plain colored text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">HTML5</h3>
           </div>
 
-          <!-- Hero Image -->
+          <!-- CSS -->
           <div
-            class="flex justify-center"
-            data-reveal
-            style="--reveal-delay: 120ms"
-          >
-            <img
-              src="assets/images/dude.jpg"
-              alt="Foto profil Dude Darmawan"
-              class="w-full max-w-sm rounded-2xl object-cover shadow-xl"
-            />
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-css3-plain colored text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">CSS3</h3>
+          </div>
+
+          <!-- JavaScript -->
+          <div
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-javascript-plain colored text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">JavaScript</h3>
+          </div>
+
+          <!-- Tailwind -->
+          <div
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-tailwindcss-original colored text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">Tailwind CSS</h3>
+          </div>
+
+          <!-- Bootstrap -->
+          <div
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-bootstrap-plain colored text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">Bootstrap</h3>
+          </div>
+
+          <!-- GitHub -->
+          <div
+            class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
+            data-reveal>
+            <i class="devicon-github-original text-5xl"></i>
+            <h3 class="font-semibold text-slate-700">GitHub</h3>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section
-        id="about"
-        class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div
-          class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2"
-        >
-          <div
-            class="flex justify-center"
-            data-reveal
-            style="--reveal-delay: 120ms"
-          >
-            <img
-              src="assets/images/dudee.jpeg"
-              alt="Foto profil Dude Darmawan"
-              class="w-full max-w-sm rounded-2xl object-cover shadow-xl"
-            />
-          </div>
-          <div
-            class="mx-auto max-w-3xl px-6 text-center md:text-left"
-            data-reveal
-          >
-            <h2 class="mb-8 text-3xl font-bold text-indigo-600">About Me</h2>
+    <section id="projects"
+      class="py-24 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto max-w-6xl px-6">
+        <!-- SECTION HEADER -->
+        <div class="mb-16 text-center" data-reveal>
+          <div class="mb-5 inline-flex items-center gap-3">
+            <span class="h-px w-8 bg-indigo-600"></span>
 
-            <p class="mb-5 leading-relaxed text-slate-600">
-              Halo, saya Dude Darmawan. Saya seorang developer pemula yang
-              sedang mempelajari pengembangan website.
-            </p>
-
-            <p class="leading-relaxed text-slate-600">
-              Saya memiliki ketertarikan pada fullstack development dan ingin
-              terus mengembangkan kemampuan saya dalam membangun website modern,
-              responsif, dan interaktif.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="skills"
-        class="py-20 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div class="mx-auto max-w-6xl px-6">
-          <!-- Section Heading -->
-          <div class="mb-12 text-center" data-reveal>
-            <h2 class="text-3xl font-bold text-slate-900">My Tech Stack</h2>
-
-            <p class="mt-3 text-slate-500">
-              Technologies and tools I work with
-            </p>
-          </div>
-
-          <!-- Skills Grid -->
-          <div class="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6">
-            <!-- HTML -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-html5-plain colored text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">HTML5</h3>
-            </div>
-
-            <!-- CSS -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-css3-plain colored text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">CSS3</h3>
-            </div>
-
-            <!-- JavaScript -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-javascript-plain colored text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">JavaScript</h3>
-            </div>
-
-            <!-- Tailwind -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-tailwindcss-original colored text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">Tailwind CSS</h3>
-            </div>
-
-            <!-- Bootstrap -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-bootstrap-plain colored text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">Bootstrap</h3>
-            </div>
-
-            <!-- GitHub -->
-            <div
-              class="flex flex-col items-center gap-3 rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
-              data-reveal
-            >
-              <i class="devicon-github-original text-5xl"></i>
-              <h3 class="font-semibold text-slate-700">GitHub</h3>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="projects"
-        class="py-24 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div class="mx-auto max-w-6xl px-6">
-          <!-- SECTION HEADER -->
-          <div class="mb-16 text-center" data-reveal>
-            <div class="mb-5 inline-flex items-center gap-3">
-              <span class="h-px w-8 bg-indigo-600"></span>
-
-              <span
-                class="text-xs font-bold uppercase tracking-[0.25em] text-indigo-600"
-              >
-                My Portfolio
-              </span>
-
-              <span class="h-px w-8 bg-indigo-600"></span>
-            </div>
-
-            <h2
-              class="text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl"
-            >
-              Projects I've
-              <span class="text-indigo-600">Built.</span>
-            </h2>
-
-            <p
-              class="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-500 md:text-lg"
-            >
-              A collection of projects showcasing my journey, creativity, and
-              passion for web development.
-            </p>
-
-            <div class="mt-7 flex items-center justify-center gap-2">
-              <span class="h-2 w-2 rounded-full bg-indigo-600"></span>
-              <span class="text-sm font-medium text-slate-500">
-                5 Featured Projects
-              </span>
-            </div>
-          </div>
-
-          <!-- PROJECT GRID -->
-          <div
-            class="grid grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3"
-          >
-            <!-- PROJECT 1: KOPI SENJA -->
-            <article
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
-              data-reveal
-            >
-              <!-- Image -->
-              <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
-                <img
-                  src="assets/images/kopi-senja.png"
-                  alt="Kopi Senja Website Preview"
-                  class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              <!-- Content -->
-              <div class="flex flex-1 flex-col p-6">
-                <div class="mb-3 flex items-center justify-between">
-                  <span
-                    class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700"
-                  >
-                    Landing Page
-                  </span>
-
-                  <span class="text-xs font-medium text-slate-400">
-                    01 / 05
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600"
-                >
-                  Kopi Senja
-                </h3>
-
-                <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
-                  Website coffee shop dengan tampilan hangat, menu produk,
-                  keranjang belanja, dan fitur checkout.
-                </p>
-
-                <!-- Technologies -->
-                <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
-                  <span
-                    class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700"
-                  >
-                    HTML
-                  </span>
-
-                  <span
-                    class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700"
-                  >
-                    CSS
-                  </span>
-
-                  <span
-                    class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800"
-                  >
-                    JavaScript
-                  </span>
-                </div>
-
-                <!-- GitHub -->
-                <div class="mt-auto pt-7">
-                  <a
-                    href="https://github.com/shyperxly/coffeshop-landing-page"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
-                  >
-                    <span>View on GitHub</span>
-                    <span>↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 2: STUDENT DASHBOARD -->
-            <article
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
-              data-reveal
-            >
-              <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
-                <img
-                  src="assets/images/student-dashboard.png"
-                  alt="Student Dashboard Preview"
-                  class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="flex flex-1 flex-col p-6">
-                <div class="mb-3 flex items-center justify-between">
-                  <span
-                    class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700"
-                  >
-                    Dashboard
-                  </span>
-
-                  <span class="text-xs font-medium text-slate-400">
-                    02 / 05
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600"
-                >
-                  Student Dashboard
-                </h3>
-
-                <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
-                  Dashboard untuk menampilkan daftar siswa, kelas, nilai, dan
-                  informasi secara dinamis menggunakan TypeScript.
-                </p>
-
-                <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
-                  <span
-                    class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700"
-                  >
-                    HTML
-                  </span>
-
-                  <span
-                    class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700"
-                  >
-                    CSS
-                  </span>
-
-                  <span
-                    class="rounded-md bg-sky-100 px-3 py-1.5 text-xs font-semibold text-sky-700"
-                  >
-                    TypeScript
-                  </span>
-                </div>
-
-                <div class="mt-auto pt-7">
-                  <a
-                    href="https://github.com/shyperxly/d5s1-Student-Dashboard-TS"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
-                  >
-                    <span>View on GitHub</span>
-                    <span>↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 3: EXPENSE TRACKER -->
-            <article
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
-              data-reveal
-            >
-              <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
-                <img
-                  src="assets/images/expense-tracker.png"
-                  alt="Expense Tracker Preview"
-                  class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="flex flex-1 flex-col p-6">
-                <div class="mb-3 flex items-center justify-between">
-                  <span
-                    class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700"
-                  >
-                    Web Application
-                  </span>
-
-                  <span class="text-xs font-medium text-slate-400">
-                    03 / 05
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600"
-                >
-                  Expense Tracker
-                </h3>
-
-                <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
-                  Aplikasi pencatatan pengeluaran untuk menambahkan, melihat,
-                  dan menghapus transaksi dengan mudah.
-                </p>
-
-                <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
-                  <span
-                    class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700"
-                  >
-                    HTML
-                  </span>
-
-                  <span
-                    class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700"
-                  >
-                    CSS
-                  </span>
-
-                  <span
-                    class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800"
-                  >
-                    JavaScript
-                  </span>
-                </div>
-
-                <div class="mt-auto pt-7">
-                  <a
-                    href="https://github.com/shyperxly/d3s1-dude-darmawan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
-                  >
-                    <span>View on GitHub</span>
-                    <span>↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 4: NESCAFE ICE ROAST -->
-            <article
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
-              data-reveal
-            >
-              <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
-                <img
-                  src="assets/images/nescafe-ice-roast.png"
-                  alt="Nescafe Ice Roast Preview"
-                  class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="flex flex-1 flex-col p-6">
-                <div class="mb-3 flex items-center justify-between">
-                  <span
-                    class="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700"
-                  >
-                    Product Landing Page
-                  </span>
-
-                  <span class="text-xs font-medium text-slate-400">
-                    04 / 05
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600"
-                >
-                  Nescafé Ice Roast
-                </h3>
-
-                <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
-                  Landing page produk kopi dengan hero section, informasi
-                  produk, dan desain yang responsif.
-                </p>
-
-                <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
-                  <span
-                    class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700"
-                  >
-                    HTML
-                  </span>
-
-                  <span
-                    class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700"
-                  >
-                    CSS
-                  </span>
-
-                  <span
-                    class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800"
-                  >
-                    JavaScript
-                  </span>
-                </div>
-
-                <div class="mt-auto pt-7">
-                  <a
-                    href="https://github.com/shyperxly/tugas-d1s1-dumbways-dude-darmawan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
-                  >
-                    <span>View on GitHub</span>
-                    <span>↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 5: GUEST BOOK -->
-            <article
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
-              data-reveal
-            >
-              <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
-                <img
-                  src="assets/images/guest-book.png"
-                  alt="Guest Book Preview"
-                  class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="flex flex-1 flex-col p-6">
-                <div class="mb-3 flex items-center justify-between">
-                  <span
-                    class="rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700"
-                  >
-                    Web Application
-                  </span>
-
-                  <span class="text-xs font-medium text-slate-400">
-                    05 / 05
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600"
-                >
-                  Guest Book
-                </h3>
-
-                <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
-                  Website buku tamu dengan form pesan, manipulasi DOM, dan
-                  daftar pesan pengunjung secara dinamis.
-                </p>
-
-                <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
-                  <span
-                    class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700"
-                  >
-                    HTML
-                  </span>
-
-                  <span
-                    class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700"
-                  >
-                    CSS
-                  </span>
-
-                  <span
-                    class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800"
-                  >
-                    JavaScript
-                  </span>
-                </div>
-
-                <div class="mt-auto pt-7">
-                  <a
-                    href="https://github.com/shyperxly/d2s1-dude-darmawan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
-                  >
-                    <span>View on GitHub</span>
-                    <span>↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT SECTION -->
-      <section
-        id="contact"
-        class="py-24 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div class="mx-auto max-w-6xl px-6">
-          <!-- Heading -->
-          <div class="mb-16 text-center" data-reveal>
-            <span
-              class="text-sm font-bold uppercase tracking-[0.25em] text-indigo-600"
-            >
-              Get In Touch
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-indigo-600">
+              My Portfolio
             </span>
 
-            <h2
-              class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl"
-            >
-              Let's Work
-              <span class="text-indigo-600">Together.</span>
-            </h2>
-
-            <p class="mx-auto mt-5 max-w-xl text-base leading-7 text-slate-500">
-              Punya pertanyaan, ide project, atau ingin bekerja sama? Jangan
-              ragu untuk menghubungi saya.
-            </p>
+            <span class="h-px w-8 bg-indigo-600"></span>
           </div>
 
-          <!-- Contact Layout -->
-          <div class="grid grid-cols-1 gap-10 lg:grid-cols-2">
-            <!-- LEFT: CONTACT INFORMATION -->
-            <div
-              class="flex flex-col justify-between rounded-3xl bg-slate-900 p-8 text-white md:p-10"
-              data-reveal
-            >
-              <div>
-                <span
-                  class="text-sm font-semibold uppercase tracking-widest text-indigo-400"
-                >
-                  Contact Information
+          <h2 class="text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
+            Projects I've
+            <span class="text-indigo-600">Built.</span>
+          </h2>
+
+          <p class="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-500 md:text-lg">
+            A collection of projects showcasing my journey, creativity, and
+            passion for web development.
+          </p>
+
+          <div class="mt-7 flex items-center justify-center gap-2">
+            <span class="h-2 w-2 rounded-full bg-indigo-600"></span>
+            <span class="text-sm font-medium text-slate-500">
+              5 Featured Projects
+            </span>
+          </div>
+        </div>
+
+        <!-- PROJECT GRID -->
+        <div class="grid grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- PROJECT 1: KOPI SENJA -->
+          <article
+            class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
+            data-reveal>
+            <!-- Image -->
+            <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
+              <img src="assets/images/kopi-senja.png" alt="Kopi Senja Website Preview"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+            </div>
+
+            <!-- Content -->
+            <div class="flex flex-1 flex-col p-6">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
+                  Landing Page
                 </span>
 
-                <h3 class="mt-5 text-3xl font-bold leading-tight">
-                  Let's talk about
-                  <span class="text-indigo-400">your next project.</span>
-                </h3>
-
-                <p class="mt-5 max-w-md leading-7 text-slate-400">
-                  Saya selalu terbuka untuk kesempatan baru, kolaborasi, dan
-                  diskusi seputar web development.
-                </p>
+                <span class="text-xs font-medium text-slate-400">
+                  01 / 05
+                </span>
               </div>
 
-              <!-- Contact Details -->
-              <div class="mt-12 space-y-6">
-                <!-- Email -->
-                <div class="flex items-center gap-4">
-                  <div
-                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10 text-indigo-400"
-                  >
-                    <i class="devicon-google-plain text-xl"></i>
-                  </div>
+              <h3 class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600">
+                Kopi Senja
+              </h3>
 
-                  <div>
-                    <p class="text-xs text-slate-400">Email</p>
-                    <a
-                      href="mailto:drmwndude@gmail.com"
-                      class="mt-1 text-sm font-medium transition hover:text-indigo-400"
-                    >
-                      drmwndude@gmail.com
-                    </a>
-                  </div>
-                </div>
+              <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
+                Website coffee shop dengan tampilan hangat, menu produk,
+                keranjang belanja, dan fitur checkout.
+              </p>
 
-                <!-- GitHub -->
-                <div class="flex items-center gap-4">
-                  <div
-                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10"
-                  >
-                    <i class="devicon-github-original text-xl"></i>
-                  </div>
+              <!-- Technologies -->
+              <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
+                <span class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700">
+                  HTML
+                </span>
 
-                  <div>
-                    <p class="text-xs text-slate-400">GitHub</p>
-                    <a
-                      href="https://github.com/shyperxly"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="mt-1 text-sm font-medium transition hover:text-indigo-400"
-                    >
-                      github.com/shyperxly
-                    </a>
-                  </div>
-                </div>
+                <span class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                  CSS
+                </span>
 
-                <!-- LinkedIn -->
-                <div class="flex items-center gap-4">
-                  <div
-                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10"
-                  >
-                    <i class="devicon-linkedin-plain text-xl"></i>
-                  </div>
-
-                  <div>
-                    <p class="text-xs text-slate-400">LinkedIn</p>
-                    <a
-                      href="https://www.linkedin.com/in/dude-darmawan-599167360"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="mt-1 text-sm font-medium transition hover:text-indigo-400"
-                    >
-                      Connect with me
-                    </a>
-                  </div>
-                </div>
+                <span class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800">
+                  JavaScript
+                </span>
               </div>
 
-              <!-- Social Media -->
-              <div class="mt-12 border-t border-white/10 pt-7">
-                <p class="mb-4 text-sm font-medium text-slate-400">
-                  Follow my journey
-                </p>
+              <!-- GitHub -->
+              <div class="mt-auto pt-7">
+                <a href="https://github.com/shyperxly/coffeshop-landing-page" target="_blank" rel="noopener noreferrer"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600">
+                  <span>View on GitHub</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
 
-                <div class="flex gap-3">
-                  <a
-                    href="https://github.com/shyperxly"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="GitHub"
-                    class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 transition hover:bg-indigo-600"
-                  >
-                    <i class="devicon-github-original text-lg"></i>
+          <!-- PROJECT 2: STUDENT DASHBOARD -->
+          <article
+            class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
+            data-reveal>
+            <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
+              <img src="assets/images/student-dashboard.png" alt="Student Dashboard Preview"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+            </div>
+
+            <div class="flex flex-1 flex-col p-6">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
+                  Dashboard
+                </span>
+
+                <span class="text-xs font-medium text-slate-400">
+                  02 / 05
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600">
+                Student Dashboard
+              </h3>
+
+              <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
+                Dashboard untuk menampilkan daftar siswa, kelas, nilai, dan
+                informasi secara dinamis menggunakan TypeScript.
+              </p>
+
+              <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
+                <span class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700">
+                  HTML
+                </span>
+
+                <span class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                  CSS
+                </span>
+
+                <span class="rounded-md bg-sky-100 px-3 py-1.5 text-xs font-semibold text-sky-700">
+                  TypeScript
+                </span>
+              </div>
+
+              <div class="mt-auto pt-7">
+                <a href="https://github.com/shyperxly/d5s1-Student-Dashboard-TS" target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600">
+                  <span>View on GitHub</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: EXPENSE TRACKER -->
+          <article
+            class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
+            data-reveal>
+            <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
+              <img src="assets/images/expense-tracker.png" alt="Expense Tracker Preview"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+            </div>
+
+            <div class="flex flex-1 flex-col p-6">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+                  Web Application
+                </span>
+
+                <span class="text-xs font-medium text-slate-400">
+                  03 / 05
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600">
+                Expense Tracker
+              </h3>
+
+              <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
+                Aplikasi pencatatan pengeluaran untuk menambahkan, melihat,
+                dan menghapus transaksi dengan mudah.
+              </p>
+
+              <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
+                <span class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700">
+                  HTML
+                </span>
+
+                <span class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                  CSS
+                </span>
+
+                <span class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800">
+                  JavaScript
+                </span>
+              </div>
+
+              <div class="mt-auto pt-7">
+                <a href="https://github.com/shyperxly/d3s1-dude-darmawan" target="_blank" rel="noopener noreferrer"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600">
+                  <span>View on GitHub</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: NESCAFE ICE ROAST -->
+          <article
+            class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
+            data-reveal>
+            <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
+              <img src="assets/images/nescafe-ice-roast.png" alt="Nescafe Ice Roast Preview"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+            </div>
+
+            <div class="flex flex-1 flex-col p-6">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
+                  Product Landing Page
+                </span>
+
+                <span class="text-xs font-medium text-slate-400">
+                  04 / 05
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600">
+                Nescafé Ice Roast
+              </h3>
+
+              <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
+                Landing page produk kopi dengan hero section, informasi
+                produk, dan desain yang responsif.
+              </p>
+
+              <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
+                <span class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700">
+                  HTML
+                </span>
+
+                <span class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                  CSS
+                </span>
+
+                <span class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800">
+                  JavaScript
+                </span>
+              </div>
+
+              <div class="mt-auto pt-7">
+                <a href="https://github.com/shyperxly/tugas-d1s1-dumbways-dude-darmawan" target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600">
+                  <span>View on GitHub</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: GUEST BOOK -->
+          <article
+            class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-xl"
+            data-reveal>
+            <div class="aspect-video shrink-0 overflow-hidden bg-slate-100">
+              <img src="assets/images/guest-book.png" alt="Guest Book Preview"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+            </div>
+
+            <div class="flex flex-1 flex-col p-6">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700">
+                  Web Application
+                </span>
+
+                <span class="text-xs font-medium text-slate-400">
+                  05 / 05
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-slate-900 transition-colors group-hover:text-indigo-600">
+                Guest Book
+              </h3>
+
+              <p class="mt-3 min-h-22 text-sm leading-6 text-slate-500">
+                Website buku tamu dengan form pesan, manipulasi DOM, dan
+                daftar pesan pengunjung secara dinamis.
+              </p>
+
+              <div class="mt-5 flex min-h-8 flex-wrap content-start gap-2">
+                <span class="rounded-md bg-orange-100 px-3 py-1.5 text-xs font-semibold text-orange-700">
+                  HTML
+                </span>
+
+                <span class="rounded-md bg-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                  CSS
+                </span>
+
+                <span class="rounded-md bg-yellow-100 px-3 py-1.5 text-xs font-semibold text-yellow-800">
+                  JavaScript
+                </span>
+              </div>
+
+              <div class="mt-auto pt-7">
+                <a href="https://github.com/shyperxly/d2s1-dude-darmawan" target="_blank" rel="noopener noreferrer"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600">
+                  <span>View on GitHub</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact"
+      class="py-24 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto max-w-6xl px-6">
+        <!-- Heading -->
+        <div class="mb-16 text-center" data-reveal>
+          <span class="text-sm font-bold uppercase tracking-[0.25em] text-indigo-600">
+            Get In Touch
+          </span>
+
+          <h2 class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
+            Let's Work
+            <span class="text-indigo-600">Together.</span>
+          </h2>
+
+          <p class="mx-auto mt-5 max-w-xl text-base leading-7 text-slate-500">
+            Punya pertanyaan, ide project, atau ingin bekerja sama? Jangan
+            ragu untuk menghubungi saya.
+          </p>
+        </div>
+
+        <!-- Contact Layout -->
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-2">
+          <!-- LEFT: CONTACT INFORMATION -->
+          <div class="flex flex-col justify-between rounded-3xl bg-slate-900 p-8 text-white md:p-10" data-reveal>
+            <div>
+              <span class="text-sm font-semibold uppercase tracking-widest text-indigo-400">
+                Contact Information
+              </span>
+
+              <h3 class="mt-5 text-3xl font-bold leading-tight">
+                Let's talk about
+                <span class="text-indigo-400">your next project.</span>
+              </h3>
+
+              <p class="mt-5 max-w-md leading-7 text-slate-400">
+                Saya selalu terbuka untuk kesempatan baru, kolaborasi, dan
+                diskusi seputar web development.
+              </p>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="mt-12 space-y-6">
+              <!-- Email -->
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10 text-indigo-400">
+                  <i class="devicon-google-plain text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="text-xs text-slate-400">Email</p>
+                  <a href="mailto:drmwndude@gmail.com"
+                    class="mt-1 text-sm font-medium transition hover:text-indigo-400">
+                    drmwndude@gmail.com
                   </a>
+                </div>
+              </div>
 
-                  <a
-                    href="https://www.linkedin.com/in/dude-darmawan-599167360"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="LinkedIn"
-                    class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 transition hover:bg-indigo-600"
-                  >
-                    <i class="devicon-linkedin-plain text-lg"></i>
+              <!-- GitHub -->
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10">
+                  <i class="devicon-github-original text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="text-xs text-slate-400">GitHub</p>
+                  <a href="https://github.com/shyperxly" target="_blank" rel="noopener noreferrer"
+                    class="mt-1 text-sm font-medium transition hover:text-indigo-400">
+                    github.com/shyperxly
+                  </a>
+                </div>
+              </div>
+
+              <!-- LinkedIn -->
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10">
+                  <i class="devicon-linkedin-plain text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="text-xs text-slate-400">LinkedIn</p>
+                  <a href="https://www.linkedin.com/in/dude-darmawan-599167360" target="_blank"
+                    rel="noopener noreferrer" class="mt-1 text-sm font-medium transition hover:text-indigo-400">
+                    Connect with me
                   </a>
                 </div>
               </div>
             </div>
 
-            <!-- RIGHT: CONTACT FORM -->
-            <div
-              class="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-sm md:p-10"
-              data-reveal
-              style="--reveal-delay: 120ms"
-            >
-              <div class="mb-8">
-                <h3 class="text-2xl font-bold text-slate-900">
-                  Send Me a Message
-                </h3>
+            <!-- Social Media -->
+            <div class="mt-12 border-t border-white/10 pt-7">
+              <p class="mb-4 text-sm font-medium text-slate-400">
+                Follow my journey
+              </p>
 
-                <p class="mt-2 text-sm leading-6 text-slate-500">
-                  Isi formulir berikut dan pesan akan diteruskan langsung ke
-                  WhatsApp saya.
-                </p>
+              <div class="flex gap-3">
+                <a href="https://github.com/shyperxly" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                  class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 transition hover:bg-indigo-600">
+                  <i class="devicon-github-original text-lg"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/dude-darmawan-599167360" target="_blank" rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 transition hover:bg-indigo-600">
+                  <i class="devicon-linkedin-plain text-lg"></i>
+                </a>
               </div>
-
-              <form id="contact-form" class="space-y-6">
-                <!-- Name -->
-                <div>
-                  <label
-                    for="nama"
-                    class="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Full Name
-                  </label>
-
-                  <input
-                    type="text"
-                    id="nama"
-                    name="nama"
-                    placeholder="Masukkan nama kamu"
-                    required
-                    class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100"
-                  />
-                </div>
-
-                <!-- Email -->
-                <div>
-                  <label
-                    for="email"
-                    class="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Email Address
-                  </label>
-
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="nama@email.com"
-                    required
-                    class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100"
-                  />
-                </div>
-
-                <!-- Message -->
-                <div>
-                  <label
-                    for="pesan"
-                    class="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Your Message
-                  </label>
-
-                  <textarea
-                    id="pesan"
-                    name="pesan"
-                    rows="5"
-                    placeholder="Ceritakan pesan atau ide project kamu..."
-                    required
-                    class="w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100"
-                  ></textarea>
-                </div>
-
-                <!-- Submit -->
-                <button
-                  type="submit"
-                  class="flex w-full items-center justify-center gap-3 rounded-xl bg-indigo-600 px-6 py-4 text-sm font-bold text-white shadow-lg shadow-indigo-200 transition duration-300 hover:-translate-y-1 hover:bg-indigo-700 hover:shadow-xl"
-                >
-                  Send Message
-                  <span>→</span>
-                </button>
-              </form>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- FOOTER -->
-      <footer
-        class="border-t border-slate-200 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white"
-      >
-        <div class="mx-auto max-w-6xl px-6 py-8" data-reveal>
-          <div
-            class="flex flex-col items-center justify-between gap-5 md:flex-row"
-          >
-            <!-- Brand -->
-            <a
-              href="#home"
-              class="text-xl font-extrabold tracking-tight text-indigo-600"
-            >
-              Dude.
+          <!-- RIGHT: CONTACT FORM -->
+          <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-sm md:p-10" data-reveal
+            style="--reveal-delay: 120ms">
+            <div class="mb-8">
+              <h3 class="text-2xl font-bold text-slate-900">
+                Send Me a Message
+              </h3>
+
+              <p class="mt-2 text-sm leading-6 text-slate-500">
+                Isi formulir berikut dan pesan akan diteruskan langsung ke
+                WhatsApp saya.
+              </p>
+            </div>
+
+            <form id="contact-form" class="space-y-6">
+              <!-- Name -->
+              <div>
+                <label for="nama" class="mb-2 block text-sm font-semibold text-slate-700">
+                  Full Name
+                </label>
+
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" required
+                  class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100" />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="mb-2 block text-sm font-semibold text-slate-700">
+                  Email Address
+                </label>
+
+                <input type="email" id="email" name="email" placeholder="nama@email.com" required
+                  class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100" />
+              </div>
+
+              <!-- Message -->
+              <div>
+                <label for="pesan" class="mb-2 block text-sm font-semibold text-slate-700">
+                  Your Message
+                </label>
+
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Ceritakan pesan atau ide project kamu..."
+                  required
+                  class="w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100"></textarea>
+              </div>
+
+              <!-- Submit -->
+              <button type="submit"
+                class="flex w-full items-center justify-center gap-3 rounded-xl bg-indigo-600 px-6 py-4 text-sm font-bold text-white shadow-lg shadow-indigo-200 transition duration-300 hover:-translate-y-1 hover:bg-indigo-700 hover:shadow-xl">
+                Send Message
+                <span>→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="border-t border-slate-200 bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div class="mx-auto max-w-6xl px-6 py-8" data-reveal>
+        <div class="flex flex-col items-center justify-between gap-5 md:flex-row">
+          <!-- Brand -->
+          <a href="#home" class="text-xl font-extrabold tracking-tight text-indigo-600">
+            Dude.
+          </a>
+
+          <!-- Footer Navigation -->
+          <div class="flex flex-wrap justify-center gap-6 text-sm font-medium text-slate-500">
+            <a href="#home" class="transition hover:text-indigo-600">
+              Home
             </a>
 
-            <!-- Footer Navigation -->
-            <div
-              class="flex flex-wrap justify-center gap-6 text-sm font-medium text-slate-500"
-            >
-              <a href="#home" class="transition hover:text-indigo-600">
-                Home
-              </a>
+            <a href="#about" class="transition hover:text-indigo-600">
+              About
+            </a>
 
-              <a href="#about" class="transition hover:text-indigo-600">
-                About
-              </a>
+            <a href="#skills" class="transition hover:text-indigo-600">
+              Skills
+            </a>
 
-              <a href="#skills" class="transition hover:text-indigo-600">
-                Skills
-              </a>
+            <a href="#projects" class="transition hover:text-indigo-600">
+              Projects
+            </a>
 
-              <a href="#projects" class="transition hover:text-indigo-600">
-                Projects
-              </a>
-
-              <a href="#contact" class="transition hover:text-indigo-600">
-                Contact
-              </a>
-            </div>
-
-            <p class="text-center text-xs text-slate-400">
-              © 2026 Dude Darmawan. All rights reserved.
-            </p>
+            <a href="#contact" class="transition hover:text-indigo-600">
+              Contact
+            </a>
           </div>
-        </div>
-      </footer>
-    </main>
 
-    <script src="js/script.js"></script>
-  </body>
+          <p class="text-center text-xs text-slate-400">
+            © 2026 Dude Darmawan. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+
 </html>

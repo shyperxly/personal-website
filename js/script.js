@@ -1,4 +1,3 @@
-// CONTACT FORM - WHATSAPP
 const contactForm = document.getElementById("contact-form");
 
 if (contactForm) {
@@ -29,7 +28,6 @@ ${pesan}
   });
 }
 
-// DARK MODE
 const themeToggle = document.getElementById("theme-toggle");
 const themeIcon = document.getElementById("theme-icon");
 const root = document.documentElement;
@@ -55,7 +53,6 @@ function updateThemeButton() {
   }
 }
 
-// The HTML applies this before paint; this also provides a safe fallback.
 const savedTheme = readSavedTheme();
 const initialIsDark = savedTheme
   ? savedTheme === "dark"
@@ -69,28 +66,19 @@ if (themeToggle) {
     root.classList.toggle("dark", isDark);
     try {
       localStorage.setItem("theme", isDark ? "dark" : "light");
-    } catch (_) {
-      // The theme still works for this page view if storage is unavailable.
-    }
+    } catch (_) {}
     updateThemeButton();
   });
 }
 
-// SCROLL REVEAL ANIMATION
-
 const revealElements = document.querySelectorAll("[data-reveal]");
 
-// Mengecek dukungan Intersection Observer
 if ("IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {
-        // Mengecek apakah elemen masuk viewport
         if (entry.isIntersecting) {
-          // Menampilkan elemen
           entry.target.classList.add("is-visible");
-
-          // Berhenti mengamati elemen
           observer.unobserve(entry.target);
         }
       });
@@ -100,13 +88,10 @@ if ("IntersectionObserver" in window) {
       rootMargin: "0px 0px -40px 0px",
     },
   );
-
-  // Mengamati setiap elemen
   revealElements.forEach((element) => {
     revealObserver.observe(element);
   });
 } else {
-  // Fallback jika browser tidak mendukung
   revealElements.forEach((element) => {
     element.classList.add("is-visible");
   });

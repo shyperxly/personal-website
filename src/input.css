@@ -1,7 +1,1 @@
 @import "tailwindcss";
-
-/* Tailwind v4: use the .dark class on <html> as the dark variant trigger. */
-@custom-variant dark (&:where(.dark, .dark *));
-
-/* Scan the delivered HTML so every utility used by the page is generated. */
-@source "../index.html";

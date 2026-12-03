@@ -109,7 +109,6 @@ body {
   transform: translateY(0);
 }
 
-/* Menghormati preferensi reduced motion */
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] {
     opacity: 1;
